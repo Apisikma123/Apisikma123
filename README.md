@@ -1,6 +1,14 @@
-<h2 align="center">Hi 👋! My name is Muhammad Aga Putra and I'm a Student from MEDAN</h2>
+<h2 align="center">Hi 👋! I'm Muhammad Aga Putra — Software Engineer & Founder of Web by Aga</h2>
 
-<h2 align="center">My Portofolio https://porto-aga.vercel.app/</h2>
+<p align="center">
+  <strong>Developer Portfolio:</strong> <a href="https://porto-aga.vercel.app/">porto-aga.vercel.app</a> ·
+  <strong>Jasa Website UMKM Resmi:</strong> <a href="https://web-by-aga.vercel.app/">Web by Aga (Mulai Rp200.000)</a> ·
+  <a href="https://web-by-aga.vercel.app/harga-pembuatan-website">Daftar Harga Resmi</a>
+</p>
+
+<p align="center">
+  Software Engineer & Frontend Developer berbasis di Indonesia (Medan). Selain pengembangan aplikasi web dan WebGL di portofolio personal, saya mengelola <strong>Web by Aga</strong> yang menyediakan jasa pembuatan website UMKM, profil usaha, katalog produk, dan landing page siap online tahun pertama mulai Rp200.000.
+</p>
 ###
 
 <br clear="both">
